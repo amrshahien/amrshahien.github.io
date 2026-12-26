@@ -20,7 +20,7 @@ a{text-decoration:none;color:inherit}
 header{position:sticky;top:0;z-index:20;background:rgba(247,243,234,.94);backdrop-filter:blur(10px);border-bottom:1px solid #e3dac6}
 .nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:13px 0}
 .brand{display:flex;align-items:center;gap:12px;font-weight:900;font-size:21px;color:var(--green)}
-.brand img{width:46px;height:46px;border-radius:50%;object-fit:cover;border:3px solid var(--lime)}
+.brand .monogram{width:48px;height:48px;border-radius:50%;background:var(--green);color:var(--lime);display:flex;align-items:center;justify-content:center;font-size:18px;font-weight:900;letter-spacing:1px}
 .brand small{display:block;font-size:12.5px;color:var(--muted);font-weight:700}
 .nav nav{display:flex;gap:22px;font-size:15.5px;font-weight:700;color:var(--green)}
 .nav nav a:hover{color:var(--lime2)}
@@ -105,17 +105,32 @@ footer a{color:var(--lime);font-weight:800}
 @media(max-width:940px){.services{grid-template-columns:1fr 1fr}.steps,.who,.market-grid{grid-template-columns:1fr 1fr}.dark-grid{grid-template-columns:1fr}}
 @media(max-width:820px){.hero-grid{grid-template-columns:1fr}.nav nav a:not(.cta){display:none}.dark,.market{padding:40px 26px}.hero{padding-top:48px}}
 @media(max-width:560px){.services,.steps,.who{grid-template-columns:1fr}.proof{gap:18px}.cta-box{padding:42px 24px}}
+
+.faq details{background:var(--card);border:1.5px solid #e7ddc6;border-radius:18px;padding:20px 26px;margin-bottom:14px}
+.faq summary{font-weight:900;color:var(--green);font-size:18px;cursor:pointer}
+.faq p{color:var(--muted);margin-top:10px}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:start;background:var(--cream2);border-radius:38px;padding:54px 48px;margin:70px 0 14px}
+.assure{list-style:none;margin-top:20px}
+.assure li{padding:6px 0;font-weight:700;color:#3d4d43}
+.assure li::before{content:"✓ ";color:var(--lime2);font-weight:900}
+.form-card{background:#fff;border-radius:26px;padding:34px;box-shadow:0 18px 40px rgba(12,43,33,.12);display:grid;gap:15px}
+.form-card h3{font-size:23px;color:var(--green)}
+.form-card label{font-weight:800;color:var(--green);font-size:15px;display:grid;gap:6px}
+.form-card input,.form-card select,.form-card textarea{font:inherit;padding:12px 15px;border:1.5px solid #ddd2b8;border-radius:13px;background:#fffdf7;color:var(--ink)}
+.form-card .consent{display:flex;gap:10px;align-items:flex-start;font-weight:600;color:var(--muted)}
+@media(max-width:820px){.contact-grid{grid-template-columns:1fr;padding:40px 26px}}
 </style>
 </head>
 <body>
 <header>
   <div class="wrap nav">
-    <a class="brand" href="#top"><img src="assets/hero-food-consulting.jpg" alt="استشارات مبيعات المواد الغذائية"><span>عمرو شاهين<small>استشارات مبيعات المواد الغذائية</small></span></a>
+    <a class="brand" href="#top"><span class="monogram">AS</span><span>عمرو شاهين<small>استشارات مبيعات المواد الغذائية</small></span></a>
     <nav>
       <a href="#services">الخدمات</a>
       <a href="#about">عن المستشار</a>
       <a href="#method">كيف نعمل معًا</a>
-      <a class="cta" href="#contact">اطلب استشارة</a>
+      <a href="#faq">الأسئلة الشائعة</a>
+      <a class="cta" href="#contact">خلينا نبدأ الكلام</a>
     </nav>
   </div>
 </header>
@@ -124,13 +139,14 @@ footer a{color:var(--lime);font-weight:800}
   <div class="hero">
     <div class="wrap hero-grid">
       <div>
-        <span class="pill">📍 تبوك • المنطقة الشمالية • السعودية</span>
-        <h1>استشارات مبيعات <span class="hl">المواد الغذائية</span> ودراسة السوق</h1>
-        <p class="lead">أنا عمرو شاهين، مستشار مبيعات مواد غذائية بخبرة عملية 12 سنة في السوق السعودي، من التوزيع الميداني إلى قيادة مبيعات المنطقة. أساعد المحلات والمطاعم والموزعين على بناء تشكيلة صحيحة، والوصول إلى الموردين المناسبين، ورفع المبيعات وتقليل الهالك — بنظام واضح ونتائج قابلة للقياس.</p>
+        <span class="pill">من الميدان… إلى نمو نشاطك</span>
+        <h1>تشكيلة أذكى.<br>توريد أثبت.<br><span class="hl">مبيعات أوضح.</span></h1>
+        <p class="lead">أنا عمرو شاهين، أساعد المحلات والمطاعم والموزعين على اتخاذ قرارات أفضل في مبيعات المواد الغذائية، بخبرة ميدانية في أسواق المنطقة الشمالية منذ 2014: تشكيلة، موردون، وتطوير مبيعات.</p>
         <div class="actions">
-          <a class="btn btn-lime" href="#contact">ابدأ من أكبر فرصة عندك</a>
-          <a class="btn btn-outline" href="#services">شوف كيف أقدر أساعدك</a>
+          <a class="btn btn-lime" href="#contact">اطلب استشارة</a>
+          <a class="btn btn-outline" href="#services">اكتشف كيف أقدر أساعدك</a>
         </div>
+        <p style="margin-top:20px;color:var(--muted);font-weight:700">📍 تبوك • حائل • سكاكا • عرعر — حضوريًا أو عن بُعد حسب الحاجة</p>
         <div class="proof">
           <div><strong>12+</strong><span>سنة خبرة عملية</span></div>
           <div><strong>2014</strong><span>بداية العمل في المواد الغذائية</span></div>
@@ -147,14 +163,14 @@ footer a{color:var(--lime);font-weight:800}
     </div>
   </div>
 
-  <div class="strip">أعمل مع من يريد تشكيلة أذكى، وتوريدًا أثبت، ومبيعات تنمو بخطة لا بالحظ</div>
+  <div class="strip">الفرصة تبدأ من فهم الرف — معرفة بالسوق من تجربة حقيقية، لا حلول جاهزة</div>
 
   <div class="wrap">
     <section id="services">
       <div class="section-head">
         <small>ماذا أقدّم</small>
-        <h2>وضوح أكبر… أداء أقوى</h2>
-        <p>الحلول عندي ليست جاهزة من الرف؛ تُبنى من واقع نشاطك وسوقك وعميلك، وتُترجم إلى خطوات عملية من أول أسبوع.</p>
+        <h2>من تحدي يومي… إلى فرصة مدروسة</h2>
+        <p>نبدأ من واقع السوق لا من التخمين، ونبني خطة تناسب نشاطك وعميلك وتُترجم إلى خطوات عملية.</p>
       </div>
       <div class="services">
         <article class="service"><div class="num">01</div><div class="icon">🧀</div><h3>بناء تشكيلة المواد الغذائية</h3><p>اختيار الأصناف والعبوات المناسبة لقناة بيعك، بتوازن بين حركة البيع والهامش والصلاحية.</p><ul><li>تشكيلة سوبرماركت وبقالات</li><li>تشكيلة مطاعم وكافيهات</li><li>أصناف سريعة وموسمية</li></ul></article>
@@ -214,8 +230,8 @@ footer a{color:var(--lime);font-weight:800}
     <section id="method">
       <div class="section-head">
         <small>كيف نعمل معًا</small>
-        <h2>من التحدي… إلى التقدم</h2>
-        <p>أربع خطوات تغيّر سلوك العمل اليومي، لا ملفًا يُحفظ في درج.</p>
+        <h2>واضحة من البداية، عملية في كل خطوة</h2>
+        <p>أربع خطوات حول نشاطك، عشان تعرف تعمل إيه وليه.</p>
       </div>
       <div class="steps">
         <div class="step"><h3>نستمع</h3><p>نتعرف على نشاطك وهدفك: افتتاح، تطوير، توريد، أو مشكلة قائمة في المبيعات أو الهالك.</p></div>
@@ -238,24 +254,57 @@ footer a{color:var(--lime);font-weight:800}
       </div>
     </section>
 
+
+    <section id="faq">
+      <div class="section-head">
+        <small>قبل ما نبدأ</small>
+        <h2>أسئلة في محلها</h2>
+      </div>
+      <div class="faq">
+        <details><summary>هل الاستشارات متاحة خارج تبوك؟</summary><p>أيوه، أغطي مدن المنطقة الشمالية: تبوك وحائل وسكاكا وعرعر، حضوريًا أو عن بُعد حسب طبيعة الاحتياج.</p></details>
+        <details><summary>هل تقدر تساعدني أفتح نشاط جديد؟</summary><p>أيوه، من اختيار التشكيلة والموردين إلى ترتيب أولويات المدن والقنوات وخطة البداية العملية.</p></details>
+        <details><summary>إزاي تبدأ الاستشارة؟</summary><p>ابعت طلب الاستشارة من النموذج تحت أو تواصل عبر LinkedIn، ونبدأ بجلسة تعريفية قصيرة نفهم فيها نشاطك وأكبر فرصة أمامك، ونحدد الخطوة التالية بوضوح قبل أي اتفاق.</p></details>
+      </div>
+    </section>
     <section id="contact">
-      <div class="cta-box">
-        <h2>حان وقت نقلة حقيقية في مبيعاتك؟</h2>
-        <p>ابدأ بجلسة تعريفية قصيرة نتكلم فيها عن نشاطك وأكبر فرصة أمامك في المنطقة الشمالية، ونحدد الخطوة التالية بوضوح.</p>
-        <div class="actions" style="justify-content:center;margin-top:0">
-          <a class="btn btn-green" href="https://www.linkedin.com/in/amr-shahien-060464458/" target="_blank" rel="noopener">تواصل عبر LinkedIn</a>
-          <a class="btn btn-outline" href="#services">شوف الخدمات</a>
+      <div class="contact-grid">
+        <div>
+          <small style="color:var(--lime2);font-weight:900">طلب استشارة</small>
+          <h2>إيه أكبر فرصة عندك؟</h2>
+          <p class="muted" style="font-size:18px">احكيلي عن نشاطك والتحدي اللي قدامك، عشان نفهم الاحتياج ونحدد الخطوة الصحيحة.</p>
+          <ul class="assure">
+            <li>النقاش يبدأ من واقع نشاطك</li>
+            <li>نطاق العمل واضح قبل الاتفاق</li>
+            <li>بياناتك تُستخدم للتواصل بخصوص طلبك فقط</li>
+          </ul>
+          <p style="margin-top:18px">أو تواصل مباشرة عبر <a href="https://www.linkedin.com/in/amr-shahien-060464458/" target="_blank" rel="noopener" style="color:var(--lime2);font-weight:900">LinkedIn</a></p>
         </div>
+        <form class="form-card" id="consultForm">
+          <h3>الخطوة الأولى</h3>
+          <label>الاسم الكامل *<input required name="name" type="text"></label>
+          <label>اسم النشاط *<input required name="business" type="text"></label>
+          <label>البريد الإلكتروني *<input required name="email" type="email"></label>
+          <label>رقم الجوال<input name="mobile" type="tel"></label>
+          <label>المدينة *<input required name="city" type="text"></label>
+          <label>نوع النشاط *<select required name="type"><option value="">اختر…</option><option>سوبرماركت / بقالة</option><option>مطعم / كافيه</option><option>موزع / تاجر</option><option>مورد / علامة تجارية</option><option>أخرى</option></select></label>
+          <label>كيف أقدر أساعدك؟ *<select required name="help"><option value="">اختر…</option><option>بناء تشكيلة المواد الغذائية</option><option>الوصول إلى الموردين</option><option>قراءة السوق والمنافسين</option><option>تطوير المبيعات والحسابات</option><option>الصلاحيات والهالك والتبريد</option><option>دخول المنطقة الشمالية</option></select></label>
+          <label>اشرح التحدي باختصار *<textarea required name="challenge" rows="4"></textarea></label>
+          <label class="consent"><input required type="checkbox"> أوافق على استخدام بياناتي للتواصل معي بخصوص طلب الاستشارة فقط</label>
+          <button class="btn btn-green" type="submit" style="width:100%;border:0;cursor:pointer">ابعت طلب الاستشارة</button>
+          <p class="note" style="text-align:center">إرسال الطلب لا يعني الاتفاق على خدمة أو دفع أي رسوم.</p>
+        </form>
       </div>
     </section>
   </div>
 </main>
 <footer>
   <div class="fbrand">عمرو شاهين</div>
-  <p>تحويل خبرة مبيعات المواد الغذائية إلى نظام نتائج قابل للتكرار — تبوك، المنطقة الشمالية</p>
+  <p>خبرة من الميدان. قرارات تصنع فرقًا. — تبوك، السعودية</p>
   <p style="margin-top:8px"><a href="#services">الخدمات</a> • <a href="#contact">تواصل</a></p>
   <p style="margin-top:8px">© <span id="year"></span> عمرو شاهين — amrshahien.com</p>
 </footer>
 <script>document.getElementById('year').textContent=new Date().getFullYear();</script>
-</body>
+<script>
+document.getElementById('consultForm').addEventListener('submit',function(e){e.preventDefault();var f=new FormData(this);var body='الاسم: '+f.get('name')+'\nالنشاط: '+f.get('business')+'\nالبريد: '+f.get('email')+'\nالجوال: '+(f.get('mobile')||'-')+'\nالمدينة: '+f.get('city')+'\nنوع النشاط: '+f.get('type')+'\nالمساعدة المطلوبة: '+f.get('help')+'\nالتحدي: '+f.get('challenge');window.location.href='mailto:amrshahien22@gmail.com?subject='+encodeURIComponent('طلب استشارة — '+f.get('business'))+'&body='+encodeURIComponent(body);});
+</script></body>
 </html>
