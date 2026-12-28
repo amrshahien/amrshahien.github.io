@@ -1,0 +1,104 @@
+:root {
+  --ink: #2b211d;
+  --green: #55372d;
+  --green-2: #754a36;
+  --lime: #e8bd72;
+  --sand: #f2e8dc;
+  --paper: #fcf8f2;
+  --muted: #70645a;
+  --line: #e8dccf;
+  --white: #fff;
+  --gold: #c89355;
+  --shadow: 0 20px 55px rgba(65, 43, 31, .12);
+  --radius: 24px;
+}
+
+body { background: var(--paper); color: var(--ink); }
+.brand-mark { background: var(--green); color: var(--lime); }
+.brand-sub, .nav { color: #75675c; }
+.nav a:hover, .footer-links a:hover { color: #9b5539; }
+.button-dark { background: #59372c; color: #fff; }
+.button-dark:hover { background: #754834; }
+.button-light { background: var(--lime); color: #3b291f; }
+.button-light:hover { background: #f0cb86; }
+.button-line { border-color: rgba(255, 242, 226, .48); color: #fff; }
+.button-line:hover { background: rgba(255, 242, 226, .11); }
+
+.hero-panel {
+  background: linear-gradient(125deg, #4d342b 0%, #6d4735 58%, #81533a 100%);
+  box-shadow: 0 24px 60px rgba(61, 40, 29, .14);
+}
+.hero-panel:before {
+  border-color: rgba(250, 228, 204, .10);
+  box-shadow: 0 0 0 55px rgba(250, 228, 204, .025), 0 0 0 112px rgba(250, 228, 204, .016);
+}
+.eyebrow { color: #efdfd0; }
+.eyebrow-dot { background: #e9bd75; box-shadow: 0 0 0 5px rgba(233, 189, 117, .16); }
+h1 em { color: #edc67f; }
+.hero-lede { color: #e9d8c9; }
+.hero-proof, .proof-item { border-color: rgba(255, 240, 223, .18); }
+.proof-label { color: #d7c0ad; }
+.hero-image { filter: saturate(.92) sepia(.07); }
+.hero-visual:after { background: linear-gradient(0deg, rgba(39, 25, 20, .64), transparent 58%); }
+.image-note { background: rgba(255, 250, 243, .97); }
+.image-note small { color: #8b5238; }
+.image-note span { color: #76675c; }
+
+.scroll-strip { color: #75665b; border-bottom-color: var(--line); }
+.scroll-strip i { background: #c69b62; }
+.kicker { color: #9a6242; }
+.kicker:before { background: #c89a66; }
+h2 { color: var(--ink); }
+.section-intro { color: var(--muted); }
+.insight, .process { background: #f3e9dd; }
+.insight-photo { box-shadow: 0 20px 55px rgba(65, 43, 31, .14); }
+.photo-stamp { background: #e7bb73; color: #4d3429; }
+.analysis-card { background: rgba(255, 255, 255, .84); border-color: rgba(121, 77, 53, .13); }
+.icon-box { background: #f3e3d2; color: #704634; }
+.chip { background: #f5eee5; color: #6a584c; }
+.truth-note { border-right-color: #bf9465; color: #6c5d51; }
+
+.digital-market { background: #fffdf9; }
+.digital-stat { background: linear-gradient(145deg, #4e342b, #74503a); }
+.digital-stat.secondary { background: #f2e8dc; color: var(--ink); border-color: #e3d3c0; }
+.digital-stat-label { color: #ecdac8; }
+.digital-stat.secondary .digital-stat-label { color: #756454; }
+.digital-stat-desc { color: #ead9cc; }
+.digital-stat.secondary .digital-stat-desc { color: #68594e; }
+.digital-source { color: #e5c392; }
+.digital-stat.secondary .digital-source { color: #9b603d; }
+.digital-caveat { background: #f8f1e7; color: #6c6056; }
+
+.services { background: var(--paper); }
+.service-card { border-color: var(--line); background: #fffdf9; }
+.service-card.featured { background: linear-gradient(145deg, #683f30, #7b4d36); border-color: #683f30; }
+.service-num { color: #b18a64; }
+.service-card.featured .service-num { color: #eed0a1; }
+.service-card p { color: #70645a; }
+.service-card.featured p { color: #f0ded0; }
+.service-link { color: #915336; }
+.service-card.featured .service-link { color: #f0c87f; }
+
+.process-card { border-top-color: #d5c3af; }
+.process-card:before { background: #8c5638; box-shadow: 0 0 0 5px #f3e9dd; }
+.process-step { color: #ad7e4f; }
+.output-panel { background: linear-gradient(125deg, #4d342b, #714a36); }
+.output-panel p { color: #e2cdb9; }
+.output-item { border-color: rgba(255, 242, 226, .25); color: #f4e7d9; }
+
+.timeline { border-right-color: #e1d2c2; }
+.timeline-item:before { background: #8c5638; border-color: var(--paper); }
+.timeline-date { color: #a57b52; }
+.timeline-company { color: #7a6557; }
+.location-tag { background: #f1e3d4; color: #72432e; }
+.audience-panel { background: #fffdf9; border-color: var(--line); }
+.audience-pill { border-color: var(--line); color: #6c574a; }
+
+.contact-panel { background: linear-gradient(125deg, #4d342b, #714a36); }
+.contact-copy .kicker { color: #e8bd72; }
+.contact-copy p { color: #e8d6c5; }
+footer { border-top-color: var(--line); color: #7a6b60; }
+
+@media (max-width: 680px) {
+  .hero-panel { box-shadow: 0 14px 35px rgba(61, 40, 29, .12); }
+}
