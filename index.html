@@ -1,194 +1,452 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ar" dir="rtl">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>عمرو شاهين | سوق المواد الغذائية في المنطقة الشمالية</title>
-<meta name="description" content="قراءة عملية لسوق المواد الغذائية في المنطقة الشمالية بالسعودية: حجم التجارة، الأسواق والسلاسل، التجار والموزعون، المنافسون، الأسعار، وتأثيرات التجارة الإلكترونية.">
-<link rel="icon" type="image/png" href="assets/favicon.png">
-<style>
-:root{--green:#0c2b21;--lime:#b8e62e;--cream:#f7f3ea;--paper:#fffdf7;--ink:#14231c;--muted:#5c6b61;--line:#e7ddc6;--gold:#c9a227}
-*{box-sizing:border-box;margin:0;padding:0}
-body{font-family:"Segoe UI",Tahoma,Arial,sans-serif;background:var(--cream);color:var(--ink);line-height:1.85}
-a{text-decoration:none;color:inherit}
-.wrap{max-width:1160px;margin:auto;padding:0 22px}
-header{position:sticky;top:0;background:rgba(247,243,234,.96);border-bottom:1px solid var(--line);z-index:10}
-.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0}
-.brand{display:flex;align-items:center;gap:12px;font-weight:900;font-size:21px;color:var(--green)}
-.brand img{width:54px;height:54px;border-radius:50%;object-fit:cover}
-.brand small{display:block;font-size:12.5px;color:var(--muted);font-weight:700}
-nav{display:flex;gap:22px;align-items:center;font-weight:700;font-size:15px}
-.cta{background:var(--green);color:#fff!important;padding:9px 20px;border-radius:999px}
-.hero{padding:72px 0 56px}
-.eyebrow{color:#7a9a12;font-weight:900;letter-spacing:1px;font-size:14px}
-h1{font-size:clamp(38px,6vw,66px);line-height:1.25;color:var(--green);margin:14px 0 18px}
-h1 .hl{background:linear-gradient(transparent 62%,var(--lime) 62%)}
-.lead{font-size:20px;color:var(--muted);max-width:760px}
-.actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:28px}
-.btn{padding:14px 28px;border-radius:999px;font-weight:900;display:inline-block}
-.btn-lime{background:var(--lime);color:var(--green)}
-.btn-outline{border:2px solid var(--green);color:var(--green)}
-.hero-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:44px;align-items:center}
-.hero-card{background:var(--paper);border:1.5px solid var(--line);border-radius:28px;padding:28px;text-align:center;box-shadow:0 18px 40px rgba(12,43,33,.08)}
-.hero-card .logo{width:150px;height:150px;border-radius:50%;object-fit:cover;margin-bottom:14px}
-.hero-card img.photo{width:100%;border-radius:20px;margin-top:16px}
-.tags{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:14px}
-.tags span{background:#eef6d8;color:#3d5a08;padding:6px 14px;border-radius:999px;font-weight:700;font-size:13.5px}
-.strip{background:var(--green);color:#fff;text-align:center;padding:18px;font-weight:900;font-size:18px}
-section{padding:64px 0 8px}
-.section-head{max-width:780px;margin-bottom:34px}
-.section-head small{color:#7a9a12;font-weight:900}
-h2{font-size:clamp(28px,4vw,42px);color:var(--green);line-height:1.35;margin:8px 0}
-.section-head p{color:var(--muted);font-size:17px}
-.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
-.card{background:var(--paper);border:1.5px solid var(--line);border-radius:24px;padding:30px}
-.card .num{color:var(--gold);font-weight:900;font-size:15px}
-.card h3{color:var(--green);font-size:22px;margin:8px 0}
-.card p{color:var(--muted)}
-.market{background:var(--green);color:#eaf3ec;border-radius:32px;padding:48px}
-.market h2{color:#fff}
-.market p{color:#cfe0d4}
-.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin:28px 0}
-.stats div{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);border-radius:20px;padding:20px;text-align:center}
-.stats strong{display:block;font-size:28px;color:var(--lime)}
-.stats span{font-size:14px;color:#cfe0d4}
-.insights{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.insight{background:var(--paper);border:1.5px solid var(--line);border-radius:24px;padding:28px}
-.insight small{color:#7a9a12;font-weight:900}
-.insight h3{color:var(--green);margin:10px 0;font-size:20px;line-height:1.5}
-.insight p{color:var(--muted);font-size:15px}
-.insight a{color:#7a9a12;font-weight:900}
-.note{background:#eef6d8;border:1.5px solid #d7e8ae;border-radius:20px;padding:22px 26px;color:#3d5a08;margin:44px 0}
-footer{background:var(--green);color:#cfe0d4;text-align:center;padding:40px 16px;margin-top:56px}
-footer img{width:72px;height:72px;border-radius:50%;object-fit:cover;margin-bottom:10px}
-footer .fbrand{color:#fff;font-weight:900;font-size:21px}
-footer a{color:var(--lime);font-weight:800}
-.cvlink{margin-top:16px;font-size:13px;opacity:.8}
-
-.highlights{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.hl-card{background:var(--green);color:#eaf3ec;border-radius:24px;padding:28px}
-.hl-card strong{display:block;font-size:34px;color:var(--lime);line-height:1.3}
-.hl-card h3{color:#fff;margin:8px 0;font-size:20px}
-.hl-card p{color:#cfe0d4;font-size:15px}
-.tips{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
-.tip{background:var(--paper);border:1.5px solid var(--line);border-right:6px solid var(--lime);border-radius:20px;padding:26px}
-.tip h3{color:var(--green);margin-bottom:8px;font-size:20px}
-.tip p{color:var(--muted)}
-@media(max-width:900px){.highlights,.tips{grid-template-columns:1fr}}
-@media(max-width:900px){.hero-grid,.grid,.insights{grid-template-columns:1fr}.stats{grid-template-columns:1fr 1fr}nav a:not(.cta){display:none}.market{padding:32px 22px}}
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#123d34">
+  <meta name="description" content="عمرو شاهين — استشارات مبيعات وتطوير سوق المواد الغذائية في المنطقة الشمالية بالسعودية. تحليل السوق والمنافسين، تحسين التشكيلة، وفهم حركة الأصناف بخبرة ميدانية تزيد عن 12 سنة.">
+  <meta property="og:title" content="عمرو شاهين | قرارات بيع أوضح من واقع السوق">
+  <meta property="og:description" content="استشارات مبيعات وتطوير سوق المواد الغذائية في المنطقة الشمالية — قراءة السوق، المنافسين، التشكيلة، وحركة الأصناف.">
+  <meta property="og:type" content="website">
+  <title>عمرو شاهين | استشارات مبيعات وتطوير سوق الأغذية</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--ink:#172c27;--green:#123d34;--green-2:#1c5948;--lime:#d6ef8e;--sand:#f4f2eb;--paper:#fbfaf6;--muted:#66746e;--line:#e6e8df;--white:#fff;--gold:#d8bd76;--shadow:0 20px 55px rgba(20,49,41,.10);--radius:24px}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth;scroll-padding-top:90px}
+    body{margin:0;background:var(--paper);color:var(--ink);font-family:"IBM Plex Sans Arabic",system-ui,sans-serif;font-size:16px;line-height:1.8}
+    a{color:inherit;text-decoration:none}
+    img{display:block;max-width:100%}
+    .wrap{width:min(1160px,calc(100% - 44px));margin-inline:auto}
+    .topbar{height:82px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+    .brand{display:flex;align-items:center;gap:12px;white-space:nowrap}
+    .brand-mark{width:43px;height:43px;border-radius:14px;background:var(--green);color:var(--lime);display:grid;place-items:center;font-size:17px;font-weight:700;letter-spacing:-.06em}
+    .brand-name{display:block;font-weight:700;font-size:17px;line-height:1.25}
+    .brand-sub{display:block;font-size:11px;color:var(--muted);margin-top:4px}
+    .nav{display:flex;align-items:center;gap:29px;font-size:13px;color:#52615a}
+    .nav a:hover{color:var(--green)}
+    .button{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:13px 19px;border-radius:999px;font-size:13px;font-weight:600;transition:transform .2s ease,background .2s ease;white-space:nowrap}
+    .button:hover{transform:translateY(-2px)}
+    .button-dark{background:var(--green);color:#fff}
+    .button-dark:hover{background:var(--green-2)}
+    .button-light{background:var(--lime);color:var(--green)}
+    .button-line{border:1px solid rgba(255,255,255,.36);color:#fff}
+    .button-line:hover{background:rgba(255,255,255,.1)}
+    .button svg{width:16px;height:16px}
+    .menu{display:none}
+    .hero{padding:24px 0 0}
+    .hero-panel{min-height:565px;overflow:hidden;border-radius:30px;background:var(--green);color:#fff;position:relative;display:grid;grid-template-columns:1fr .93fr;align-items:stretch;direction:rtl}
+    .hero-panel:before{content:"";position:absolute;width:480px;height:480px;border:1px solid rgba(255,255,255,.08);border-radius:50%;left:-176px;top:-236px;box-shadow:0 0 0 55px rgba(255,255,255,.018),0 0 0 112px rgba(255,255,255,.014);pointer-events:none}
+    .hero-copy{padding:66px 66px 51px 42px;position:relative;z-index:1;display:flex;flex-direction:column;align-items:flex-start;justify-content:center}
+    .eyebrow{display:inline-flex;align-items:center;gap:9px;color:#d9e4da;font-size:12px;letter-spacing:.01em}
+    .eyebrow-dot{width:7px;height:7px;background:var(--lime);border-radius:50%;box-shadow:0 0 0 5px rgba(214,239,142,.12)}
+    h1{font-size:clamp(42px,5.4vw,66px);line-height:1.2;letter-spacing:-.045em;margin:22px 0 18px;font-weight:600;max-width:610px}
+    h1 em{color:var(--lime);font-style:normal}
+    .hero-lede{font-size:16px;color:#d4e0d8;max-width:570px;line-height:2;margin:0 0 26px}
+    .hero-actions{display:flex;flex-wrap:wrap;gap:11px}
+    .hero-proof{display:flex;align-items:center;gap:0;margin-top:39px;padding-top:20px;border-top:1px solid rgba(255,255,255,.15);width:min(510px,100%)}
+    .proof-item{padding:0 24px;border-left:1px solid rgba(255,255,255,.15)}
+    .proof-item:first-child{padding-right:0}
+    .proof-item:last-child{border:0}
+    .proof-num{font-family:Manrope,"IBM Plex Sans Arabic",sans-serif;font-size:21px;font-weight:800;line-height:1.3;color:#fff;direction:ltr;text-align:right}
+    .proof-label{font-size:11px;color:#b9cbc1;margin-top:3px}
+    .hero-visual{position:relative;min-height:500px;padding:22px 0 22px 22px;display:flex;align-items:stretch}
+    .hero-image{width:100%;height:100%;min-height:505px;object-fit:cover;object-position:48% center;border-radius:22px 0 0 22px;filter:saturate(.8)}
+    .hero-visual:after{content:"";position:absolute;inset:22px 0 22px 22px;border-radius:22px 0 0 22px;background:linear-gradient(0deg,rgba(7,31,25,.62),transparent 58%);pointer-events:none}
+    .image-note{position:absolute;z-index:1;bottom:48px;right:26px;left:50px;background:rgba(251,250,246,.96);color:var(--ink);padding:17px 19px;border-radius:16px;box-shadow:0 16px 32px rgba(0,0,0,.18)}
+    .image-note small{display:block;color:var(--green-2);font-size:10px;font-weight:700;letter-spacing:.06em;margin-bottom:4px}
+    .image-note strong{display:block;font-size:15px;line-height:1.65;font-weight:600}
+    .image-note span{color:var(--muted);font-size:11px;display:block;margin-top:2px}
+    .scroll-strip{padding:24px 0;display:flex;justify-content:center;align-items:center;gap:22px;flex-wrap:wrap;color:#5c6b63;font-size:12px;border-bottom:1px solid var(--line)}
+    .scroll-strip span{display:inline-flex;align-items:center;gap:9px}
+    .scroll-strip i{width:4px;height:4px;border-radius:50%;background:#a1ad91;display:inline-block}
+    section{padding:102px 0}
+    .section-head{max-width:720px;margin-bottom:38px}
+    .kicker{font-size:11px;font-weight:700;letter-spacing:.1em;color:#718149;display:flex;align-items:center;gap:10px;margin-bottom:11px}
+    .kicker:before{content:"";width:25px;height:1px;background:#9caa71}
+    h2{font-size:clamp(30px,4vw,46px);line-height:1.35;letter-spacing:-.03em;font-weight:600;margin:0;color:var(--ink)}
+    .section-intro{margin:13px 0 0;color:var(--muted);font-size:15px;line-height:1.95;max-width:650px}
+    .insight{background:#f0efe8}
+    .insight-grid{display:grid;grid-template-columns:.95fr 1.05fr;gap:58px;align-items:center}
+    .insight-photo-wrap{position:relative;min-height:410px}
+    .insight-photo{height:410px;width:100%;object-fit:cover;object-position:center;border-radius:23px;box-shadow:var(--shadow)}
+    .photo-stamp{position:absolute;bottom:20px;right:-14px;background:var(--lime);color:var(--green);padding:13px 17px;border-radius:14px;font-size:12px;font-weight:600;box-shadow:0 10px 24px rgba(16,56,46,.13)}
+    .insight-copy .section-head{margin-bottom:24px}
+    .insight-copy h2{max-width:600px}
+    .insight-copy .section-intro{max-width:570px}
+    .analysis-cards{display:grid;grid-template-columns:1fr 1fr;gap:13px;margin-top:26px}
+    .analysis-card{background:rgba(255,255,255,.76);border:1px solid rgba(18,61,52,.07);padding:19px 18px 17px;border-radius:17px}
+    .analysis-card-top{display:flex;align-items:center;gap:10px;margin-bottom:10px}
+    .icon-box{width:35px;height:35px;border-radius:11px;background:#e7efda;color:var(--green);display:grid;place-items:center;flex:none}
+    .icon-box svg{width:18px;height:18px}
+    .analysis-card h3{font-size:14px;margin:0;font-weight:600}
+    .analysis-card p{font-size:11px;color:var(--muted);margin:0;line-height:1.8}
+    .chips{display:flex;gap:6px;flex-wrap:wrap;margin-top:13px}
+    .chip{background:#f2f4ed;color:#4d5d54;border-radius:999px;padding:4px 9px;font-size:10px}
+    .truth-note{margin:18px 0 0;padding:13px 15px;border-right:2px solid #b4c486;color:#5c6b63;font-size:11px;line-height:1.8}
+    .digital-market{background:#fff}
+    .digital-grid{display:grid;grid-template-columns:.78fr 1.22fr;gap:52px;align-items:center}
+    .digital-copy h2{max-width:480px}
+    .digital-stats{display:grid;grid-template-columns:1fr 1fr;gap:13px}
+    .digital-stat{min-height:218px;border-radius:19px;background:var(--green);color:#fff;padding:22px;display:flex;flex-direction:column;justify-content:space-between}
+    .digital-stat.secondary{background:var(--sand);color:var(--ink);border:1px solid var(--line)}
+    .digital-stat-label{font-size:10px;color:#c9d7ce}
+    .digital-stat.secondary .digital-stat-label{color:#68766d}
+    .digital-number{font-family:Manrope,"IBM Plex Sans Arabic",sans-serif;font-size:37px;line-height:1.2;font-weight:800;direction:ltr;text-align:right;letter-spacing:-.05em;margin:14px 0 7px}
+    .digital-number small{font-size:12px;font-weight:600;letter-spacing:0}
+    .digital-stat-desc{font-size:11px;line-height:1.8;color:#d1ded6;margin:0}
+    .digital-stat.secondary .digital-stat-desc{color:#59675f}
+    .digital-source{font-size:9px;color:#c5d2ca;margin-top:12px;text-decoration:underline;text-underline-offset:3px}
+    .digital-stat.secondary .digital-source{color:#61724d}
+    .digital-caveat{grid-column:1/-1;margin:0;padding:12px 15px;background:#f5f6f1;border-radius:13px;color:#66736b;font-size:10px;line-height:1.8}
+    .services{background:var(--paper)}
+    .services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}
+    .service-card{border:1px solid var(--line);background:#fff;border-radius:20px;padding:25px 24px 24px;min-height:235px;transition:transform .2s ease,box-shadow .2s ease}
+    .service-card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+    .service-card.featured{background:var(--green);color:#fff;border-color:var(--green)}
+    .service-num{font-family:Manrope,sans-serif;font-size:11px;color:#9aa687;letter-spacing:.12em;direction:ltr;text-align:right}
+    .service-card.featured .service-num{color:#bdd58c}
+    .service-card h3{font-size:18px;line-height:1.5;margin:17px 0 8px;font-weight:600}
+    .service-card p{font-size:12px;color:var(--muted);line-height:1.9;margin:0}
+    .service-card.featured p{color:#d2ddd5}
+    .service-link{display:inline-flex;align-items:center;gap:8px;font-size:11px;color:var(--green);font-weight:600;margin-top:18px}
+    .service-card.featured .service-link{color:var(--lime)}
+    .service-link svg{width:14px;height:14px;transform:rotate(180deg)}
+    .process{background:#f0efe8}
+    .process-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:38px;position:relative}
+    .process-card{position:relative;border-top:1px solid #c9cec1;padding:20px 4px 0 20px}
+    .process-card:before{content:"";position:absolute;top:-4px;right:0;width:7px;height:7px;border-radius:50%;background:var(--green);box-shadow:0 0 0 5px #f0efe8}
+    .process-step{font-family:Manrope,sans-serif;color:#859168;font-size:11px;direction:ltr;text-align:right;letter-spacing:.09em}
+    .process-card h3{font-size:17px;margin:12px 0 7px;font-weight:600}
+    .process-card p{font-size:12px;line-height:1.9;color:var(--muted);margin:0}
+    .output-panel{margin-top:37px;background:var(--green);color:#fff;border-radius:20px;padding:23px 26px;display:grid;grid-template-columns:.7fr 1.3fr;gap:24px;align-items:center}
+    .output-panel strong{font-size:15px;font-weight:600}
+    .output-panel p{font-size:11px;color:#c4d3ca;margin:5px 0 0}
+    .output-list{display:flex;gap:8px;flex-wrap:wrap}
+    .output-item{border:1px solid rgba(255,255,255,.22);border-radius:999px;padding:8px 12px;color:#e9eee8;font-size:10px}
+    .profile-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:68px;align-items:start}
+    .profile-intro{position:sticky;top:30px}
+    .profile-intro .section-intro{font-size:14px}
+    .location-tag{display:inline-flex;align-items:center;gap:9px;background:#edf1e7;color:var(--green);padding:9px 13px;border-radius:999px;margin-top:20px;font-size:11px}
+    .location-tag svg{width:14px;height:14px}
+    .timeline{border-right:1px solid #d8ddd1;padding-right:28px}
+    .timeline-item{position:relative;padding:0 0 31px}
+    .timeline-item:last-child{padding-bottom:0}
+    .timeline-item:before{content:"";position:absolute;right:-34px;top:7px;width:10px;height:10px;border-radius:50%;background:var(--green);border:4px solid var(--paper);box-sizing:content-box}
+    .timeline-date{font-family:Manrope,sans-serif;font-size:11px;font-weight:700;color:#849067;direction:ltr;text-align:right;letter-spacing:.03em}
+    .timeline-item h3{font-size:17px;margin:6px 0 2px;font-weight:600}
+    .timeline-company{font-size:12px;color:#62736a}
+    .timeline-item p{font-size:12px;color:var(--muted);margin:9px 0 0;max-width:540px;line-height:1.9}
+    .audience{padding:8px 0 96px}
+    .audience-panel{border:1px solid var(--line);background:#fff;border-radius:22px;padding:28px 31px;display:flex;align-items:center;justify-content:space-between;gap:22px}
+    .audience-title{font-size:14px;font-weight:600;white-space:nowrap}
+    .audience-list{display:flex;justify-content:flex-end;gap:8px;flex-wrap:wrap}
+    .audience-pill{border:1px solid var(--line);color:#4d5d54;border-radius:999px;padding:8px 13px;font-size:11px}
+    .contact{padding:0 0 75px}
+    .contact-panel{border-radius:28px;background:var(--green);color:#fff;padding:54px 58px;display:flex;justify-content:space-between;align-items:center;gap:32px;position:relative;overflow:hidden}
+    .contact-panel:after{content:"";position:absolute;width:350px;height:350px;border:1px solid rgba(255,255,255,.08);border-radius:50%;left:-150px;bottom:-250px;box-shadow:0 0 0 45px rgba(255,255,255,.02),0 0 0 90px rgba(255,255,255,.016)}
+    .contact-copy{position:relative;z-index:1;max-width:590px}
+    .contact-copy .kicker{color:var(--lime)}
+    .contact-copy h2{color:#fff;font-size:clamp(28px,3vw,38px)}
+    .contact-copy p{color:#c8d6ce;font-size:13px;margin:10px 0 0}
+    .contact-actions{display:flex;gap:9px;flex-wrap:wrap;position:relative;z-index:1}
+    footer{border-top:1px solid var(--line);padding:20px 0 28px;display:flex;justify-content:space-between;gap:20px;align-items:center;color:#7a867d;font-size:10px}
+    .footer-links{display:flex;gap:17px;align-items:center}
+    .footer-links a:hover{color:var(--green)}
+    @media (max-width:930px){
+      .nav{gap:17px}.nav a:nth-child(5){display:none}
+      .hero-panel{grid-template-columns:1fr .83fr;min-height:510px}
+      .hero-copy{padding:51px 40px 42px 26px}
+      .hero-visual{min-height:450px}.hero-image{min-height:450px}
+      .insight-grid{gap:35px}.services-grid{grid-template-columns:repeat(2,1fr)}
+      .profile-grid{gap:38px}
+      .audience-panel{align-items:flex-start;flex-direction:column}.audience-list{justify-content:flex-start}
+    }
+    @media (max-width:680px){
+      .wrap{width:min(100% - 28px,500px)}
+      .topbar{height:70px}.nav{display:none}.topbar>.button{padding:10px 14px;font-size:11px}
+      .brand-mark{width:39px;height:39px;border-radius:12px}.brand-name{font-size:15px}
+      .brand-sub{font-size:10px}
+      .hero{padding-top:10px}
+      .hero-panel{display:flex;flex-direction:column;min-height:auto;border-radius:23px}
+      .hero-copy{padding:35px 23px 25px;order:1}
+      .eyebrow{font-size:10px}
+      h1{font-size:42px;margin:18px 0 12px}
+      .hero-lede{font-size:13px;line-height:1.9}
+      .button{font-size:11px;padding:11px 14px}
+      .hero-proof{margin-top:25px;padding-top:16px}
+      .proof-item{padding:0 14px}.proof-num{font-size:18px}.proof-label{font-size:9px}
+      .hero-visual{order:0;padding:12px 12px 0;min-height:270px;height:270px}
+      .hero-image{min-height:0;height:100%;border-radius:16px}
+      .hero-visual:after{inset:12px 12px 0;border-radius:16px}
+      .image-note{bottom:14px;right:23px;left:23px;padding:11px 13px;border-radius:12px}
+      .image-note strong{font-size:12px}.image-note span{font-size:9px}.image-note small{font-size:9px}
+      .scroll-strip{gap:12px;padding:17px 5px;font-size:10px}
+      section{padding:70px 0}
+      .section-head{margin-bottom:27px}
+      .kicker{font-size:9px}h2{font-size:31px}
+      .section-intro{font-size:12px;line-height:1.9}
+      .insight-grid{grid-template-columns:1fr;gap:30px}
+      .insight-copy{order:0}.insight-photo-wrap{order:1;min-height:260px}
+      .insight-photo{height:260px;border-radius:18px}.photo-stamp{right:8px;bottom:12px;font-size:10px}
+      .analysis-cards{gap:9px;margin-top:19px}.analysis-card{padding:14px 12px;border-radius:14px}
+      .analysis-card h3{font-size:12px}.analysis-card p{font-size:10px}.chip{font-size:9px;padding:4px 7px}
+      .truth-note{font-size:10px;margin-top:14px}
+      .digital-grid{grid-template-columns:1fr;gap:24px}.digital-stats{gap:8px}.digital-stat{min-height:190px;padding:15px;border-radius:15px}.digital-number{font-size:30px}.digital-stat-desc{font-size:10px}.digital-caveat{font-size:9px}
+      .services-grid{grid-template-columns:1fr;gap:10px}
+      .service-card{min-height:auto;padding:20px;border-radius:16px}
+      .service-card h3{margin:10px 0 5px;font-size:16px}.service-card p{font-size:11px}
+      .service-link{margin-top:12px}
+      .process-grid{grid-template-columns:1fr 1fr;gap:22px 13px;margin-top:29px}
+      .process-card{padding:17px 4px 0 7px}.process-card h3{font-size:15px;margin:9px 0 5px}.process-card p{font-size:10px}
+      .output-panel{grid-template-columns:1fr;gap:13px;padding:20px;border-radius:17px;margin-top:27px}
+      .output-item{font-size:9px;padding:7px 10px}
+      .profile-grid{grid-template-columns:1fr;gap:32px}
+      .profile-intro{position:static}.timeline{margin-right:4px}
+      .timeline-item h3{font-size:15px}.timeline-item p{font-size:11px}
+      .audience{padding:0 0 65px}.audience-panel{padding:21px 18px;border-radius:17px}.audience-title{font-size:12px}
+      .audience-pill{font-size:10px;padding:7px 10px}
+      .contact{padding-bottom:42px}.contact-panel{padding:31px 22px;display:block;border-radius:21px}
+      .contact-copy h2{font-size:29px}.contact-copy p{font-size:11px}
+      .contact-actions{margin-top:20px}.contact-actions .button{flex:1}
+      footer{align-items:flex-start;flex-direction:column;padding:17px 0 23px;font-size:9px}.footer-links{gap:12px;flex-wrap:wrap}
+    }
+    @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
+  </style>
 </head>
 <body>
-<header><div class="wrap nav">
-<a class="brand" href="#top"><img src="assets/logo.png" alt="شعار عمرو شاهين"><span>عمرو شاهين<small>سوق المواد الغذائية — المنطقة الشمالية</small></span></a>
-<nav>
-<a href="#market">دراسة السوق</a>
-<a href="#areas">مجالات الخبرة</a>
-<a href="#who">لمن هذه الصفحة؟</a>
-<a href="#highlights">Highlights</a>
-<a href="#tips">نصائح المبيعات</a>
-<a href="#insights">رؤى السوق</a>
-</nav>
-</div></header>
-<main id="top">
-<div class="hero"><div class="wrap hero-grid">
-<div>
-<p class="eyebrow">سوق الغذاء • المنطقة الشمالية • السعودية</p>
-<h1>تشكيلة أذكى.<br>توريد أثبت.<br><span class="hl">مبيعات أوضح.</span></h1>
-<p class="lead">قراءة عملية لسوق المواد الغذائية في المنطقة الشمالية: حجم التجارة، خريطة الأسواق والسلاسل، التجار والموزعون المحليون، المنافسون، الأسعار، وتأثيرات التجارة الإلكترونية — بأرقام موثقة المصدر وتقديرات موضحة المنهجية.</p>
-<div class="actions">
-<a class="btn btn-lime" href="market-study.html">اقرأ دراسة السوق</a>
-<a class="btn btn-outline" href="#insights">رؤى السوق</a>
-</div>
-<p style="margin-top:22px;color:var(--muted);font-weight:700">📍 تبوك • حائل • سكاكا • عرعر</p>
-</div>
-<div class="hero-card">
-<img class="logo" src="assets/logo.png" alt="شعار عمرو شاهين">
-<h3 style="color:var(--green);font-size:23px">سوق المنطقة الشمالية</h3>
-<p style="color:var(--muted)">أرقام وخريطة أسواق ومنافسون وأسعار، من الميدان لا من التقارير فقط.</p>
-<div class="tags"><span>🛒 تشكيلة غذائية</span><span>🤝 موردون وموزعون</span><span>📈 تطوير مبيعات</span><span>📊 دراسة سوق</span></div>
-<img class="photo" src="assets/hero-food-consulting.jpg" alt="مبيعات المواد الغذائية">
-</div>
-</div></div>
-<div class="strip">الفرصة تبدأ من فهم الرف — معرفة بالسوق من تجربة حقيقية، لا حلول جاهزة</div>
-<div class="wrap">
-<section id="market">
-<div class="market">
-<small style="color:var(--lime);font-weight:900">دراسة السوق</small>
-<h2>📊 دراسة سوق المواد الغذائية والألبان في المنطقة الشمالية</h2>
-<p>دراسة عن سوق تبوك وحائل والجوف والحدود الشمالية: حجم التجارة، خريطة الأسواق والسلاسل، التجار والموزعون المحليون، قنوات البيع، المنافسون والعلامات، الأسعار وتضخم الغذاء، وتأثيرات التجارة الإلكترونية والسوق. الأرقام تقديرية للتخطيط، ومنهجيتها ومصادرها موضحة داخل الدراسة.</p>
-<div class="stats">
-<div><strong>2.6 مليون</strong><span>سكان المنطقة الشمالية</span></div>
-<div><strong>1.73 مليار ريال</strong><span>تجارة ألبان تقديرية سنويًا</span></div>
-<div><strong>85%</strong><span>حصة تجارة التجزئة</span></div>
-<div><strong>4 مناطق</strong><span>تبوك • حائل • الجوف • الحدود الشمالية</span></div>
-</div>
-<a class="btn btn-lime" href="market-study.html">اقرأ الدراسة كاملة</a>
-</div>
-</section>
-<section id="areas">
-<div class="section-head"><small>مجالات الخبرة</small><h2>من تحدي يومي… إلى فرصة مدروسة</h2><p>مجالات عملية في مبيعات المواد الغذائية بالسوق السعودي، من الرف والمخزون إلى المورد والعميل.</p></div>
-<div class="grid">
-<div class="card"><p class="num">01</p><h3>بناء التشكيلة وإدارة الأصناف</h3><p>تشكيلة مناسبة لكل قناة وحي، توازن بين الأساسيات سريعة الدوران والتنوع، ومتابعة الصلاحيات والهالك.</p></div>
-<div class="card"><p class="num">02</p><h3>الوصول إلى الموردين والموزعين</h3><p>معرفة بالتجار والموزعين المحليين في مدن الشمال، وشروط التوريد واستمراريته وسلسلة التبريد.</p></div>
-<div class="card"><p class="num">03</p><h3>التجارة الحديثة والتقليدية</h3><p>سلاسل كبرى وبقالات وأسواق محلية: العرض، المساحات، العروض، وقياس التوافر على الرف.</p></div>
-<div class="card"><p class="num">04</p><h3>قطاع الضيافة والمطاعم</h3><p>احتياجات المطاعم والكافيهات والفنادق ومقاولي التموين، خاصة حول المشروعات الساحلية والسياحية.</p></div>
-<div class="card"><p class="num">05</p><h3>دراسة السوق والمنافسون</h3><p>حجم التجارة بالمدينة والقناة، خريطة المنافسين والعلامات، والأسعار وتأثيراتها على الهوامش.</p></div>
-<div class="card"><p class="num">06</p><h3>تطوير المبيعات وخدمة العملاء</h3><p>فتح حسابات، توسيع التشكيلة لدى العميل، ومتابعة الأداء بالأرقام لا بالانطباع.</p></div>
-</div>
-</section>
-<section id="who">
-<div class="section-head"><small>لمن هذه الصفحة؟</small><h2>قراءة مفيدة لكل من يعمل في سوق الغذاء بالشمال</h2></div>
-<div class="grid">
-<div class="card"><p class="num">01</p><h3>أصحاب البقالات والسوبرماركت</h3><p>فهم حجم السوق والمنافسين والأسعار لبناء تشكيلة تبيع بهامش صحي.</p></div>
-<div class="card"><p class="num">02</p><h3>المطاعم والكافيهات والضيافة</h3><p>مصادر توريد ثابتة وأحجام مهنية وتخطيط للطلب مع نمو السياحة والمشروعات.</p></div>
-<div class="card"><p class="num">03</p><h3>الموزعون والتجار</h3><p>خريطة القنوات والمدن والفرص في منطقة واسعة بمسافات طويلة وسلسلة تبريد حساسة.</p></div>
-<div class="card"><p class="num">04</p><h3>العاملون في مبيعات الأغذية</h3><p>أرقام وسياق يساعدان على قراءة السوق واتخاذ قرارات تشكيلة وعروض أوضح.</p></div>
-</div>
-</section>
-<section id="highlights">
-<div class="section-head"><small>Highlights</small><h2>أهم ما في السوق في لمحة</h2></div>
-<div class="highlights">
-<div class="hl-card"><strong>1.73 مليار ريال</strong><h3>تجارة الألبان بالشمال</h3><p>حجم تقديري سنوي لسوق الألبان في المناطق الأربع، وتبوك وحدها نحو 589 مليون ريال.</p></div>
-<div class="hl-card"><strong>+1.5%</strong><h3>تضخم الغذاء</h3><p>تسارع أسعار الأغذية والمشروبات في نوفمبر 2026، مع قفزات في الخضار واللحوم والألبان.</p></div>
-<div class="hl-card"><strong>13–20%</strong><h3>نمو البقالة الإلكترونية</h3><p>نمو سنوي مركب متوقع للتجارة الإلكترونية الغذائية، يعيد تشكيل المنافسة والأسعار.</p></div>
-<div class="hl-card"><strong>85%</strong><h3>تجارة التجزئة</h3><p>النصيب الأكبر من تجارة الألبان، والضيافة والمطاعم نحو 15% والأسرع نموًا.</p></div>
-<div class="hl-card"><strong>2.6 مليون</strong><h3>سكان الشمال</h3><p>قاعدة مستهلكين متنامية مع مشروعات نيوم والبحر الأحمر وأمالا والسياحة.</p></div>
-<div class="hl-card"><strong>4 مدن</strong><h3>قلب السوق</h3><p>تبوك وحائل وسكاكا وعرعر تستحوذ على النصيب الأكبر من التجارة والسلاسل والموزعين.</p></div>
-</div>
-</section>
+  <header class="wrap topbar">
+    <a class="brand" href="#top" aria-label="عمرو شاهين - الرئيسية">
+      <span class="brand-mark" aria-hidden="true">ع ش</span>
+      <span><span class="brand-name">عمرو شاهين</span><span class="brand-sub">استشارات مبيعات الأغذية</span></span>
+    </a>
+    <nav class="nav" aria-label="التنقل الرئيسي">
+      <a href="#what-i-do">الخدمات</a>
+      <a href="#ecommerce">التجارة الإلكترونية</a>
+      <a href="#method">طريقة العمل</a>
+      <a href="#experience">الخبرة</a>
+      <a href="#contact">تواصل</a>
+    </nav>
+    <a class="button button-dark" href="https://www.linkedin.com/in/amr-shahien-060464458/" target="_blank" rel="noopener noreferrer">
+      تواصل عبر LinkedIn
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg>
+    </a>
+  </header>
 
-<section id="tips">
-<div class="section-head"><small>نصائح في المبيعات</small><h2>نصائح عملية من الميدان</h2><p>قواعد بسيطة تصنع فرقًا في مبيعات المواد الغذائية، من الرف إلى العميل.</p></div>
-<div class="tips">
-<div class="tip"><h3>💡 التوافر قبل العرض</h3><p>الصنف الغائب عن الرف لا يبيع مهما كان سعره. راقب التوافر أسبوعيًا قبل أي حملة عروض.</p></div>
-<div class="tip"><h3>💡 تشكيلة حسب الحي</h3><p>لا توجد تشكيلة واحدة لكل المحلات. ادرس عميل كل حي وقناة، ورتّب الأساسيات أولًا ثم التنوع.</p></div>
-<div class="tip"><h3>💡 الصلاحية فلوس</h3><p>كل يوم صلاحية يضيع هو هامش يضيع. تابع تواريخ الانتهاء، ودوّر المخزون، وقلّل المرتجعات.</p></div>
-<div class="tip"><h3>💡 بع الخدمة لا السعر فقط</h3><p>استمرارية التوريد وسرعة التعويض وترتيب الثلاجة تبني ولاءً لا يبنيه خصم مؤقت.</p></div>
-<div class="tip"><h3>💡 اعرف منافسك بالرقم</h3><p>تابع أسعار المنافسين وعروضهم أسبوعيًا، وقارن سلة أساسية ثابتة بدل الانطباعات.</p></div>
-<div class="tip"><h3>💡 العميل الصغير يكبر</h3><p>البقالة الصغيرة اليوم قد تكون سلسلة غدًا. خدمة ثابتة وزيارات منتظمة تفتح حسابات تدوم.</p></div>
-<div class="tip"><h3>💡 الثلاجة النظيفة تبيع</h3><p>عرض مرتب وواجهات ممتلئة وأسعار واضحة ترفع المبيعات دون أي خصم إضافي.</p></div>
-<div class="tip"><h3>💡 قِس قبل أن تقرر</h3><p>مبيعات كل صنف لكل عميل، نسبة الهدر، وأيام المخزون: قرارات التشكيلة بالأرقام لا بالانطباع.</p></div>
-</div>
-</section>
+  <main id="top">
+    <div class="wrap hero">
+      <div class="hero-panel">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="eyebrow-dot"></span> استشارات مبيعات وتطوير سوق الأغذية · تبوك والمنطقة الشمالية</div>
+          <h1>افهم السوق.<br><em>واختر خطوتك</em> بثقة.</h1>
+          <p class="hero-lede">أساعد منشآت الأغذية والعلامات التجارية على قراءة السوق والمنافسين، بناء تشكيلة أنسب، ومعرفة الأصناف التي تتحرك فعلًا — بخبرة ميدانية تزيد عن 12 سنة.</p>
+          <div class="hero-actions">
+            <a class="button button-light" href="#contact">ابدأ محادثة مهنية <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></a>
+            <a class="button button-line" href="#what-i-do">اكتشف الخدمات</a>
+          </div>
+          <div class="hero-proof" aria-label="ملخص الخبرة">
+            <div class="proof-item"><div class="proof-num">12+</div><div class="proof-label">سنة خبرة عملية</div></div>
+            <div class="proof-item"><div class="proof-num">2014</div><div class="proof-label">بداية العمل الميداني</div></div>
+            <div class="proof-item"><div class="proof-num">Tabuk</div><div class="proof-label">مقر العمل والتغطية</div></div>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <img class="hero-image" src="assets/shelves.jpg" alt="متخصص يراجع المنتجات وتوافرها داخل متجر أغذية" fetchpriority="high">
+          <div class="image-note"><small>من واقع الميدان</small><strong>من الرف والمخزون إلى قرار يمكن لفريقك تنفيذه.</strong><span>تحليل عملي، لا توصيات عامة.</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="wrap scroll-strip" aria-label="محاور العمل">
+      <span>السوق والقنوات <i></i></span><span>المنافسون <i></i></span><span>التشكيلة وحركة الأصناف <i></i></span><span>التوافر والهالك <i></i></span><span>المنطقة الشمالية</span>
+    </div>
 
-<section id="insights">
-<div class="section-head"><small>رؤى السوق</small><h2>من داخل الدراسة</h2><p>أهم المحاور التي تغطيها دراسة السوق.</p></div>
-<div class="insights">
-<div class="insight"><small>الأسعار</small><h3>تضخم الغذاء عند 1.5% في نوفمبر 2026</h3><p>أسعار اللحوم والخضار والألبان بالأرقام الرسمية، وأثرها على هوامش التجزئة والضيافة.</p><a href="market-study.html">اقرأ القسم ←</a></div>
-<div class="insight"><small>التجارة الإلكترونية</small><h3>البقالة الإلكترونية تعيد تشكيل السوق</h3><p>نمو سريع وشفافية أسعار وتوصيل أسرع، وأثر ذلك على محلات وموزعي الشمال.</p><a href="market-study.html">اقرأ القسم ←</a></div>
-<div class="insight"><small>خريطة الأسواق</small><h3>من يبيع أين في مدن الشمال؟</h3><p>السلاسل والأسواق المحلية والتجار والموزعون في تبوك وحائل وسكاكا وعرعر، مع حجم التجارة التقديري.</p><a href="market-study.html">اقرأ القسم ←</a></div>
-</div>
-</section>
-<div class="note"><b>تنبيه:</b> هذه صفحة تعريفية شخصية تعرض دراسة سوق من إعدادي ومعلومات عامة من مصادر منشورة وتقديرات موضحة، ولا تمثل جهة عملي ولا تعرض خدمات للبيع، ولا تعد التزامًا أو ضمانًا لأي نتيجة.</div>
-</div>
-</main>
-<footer>
-<img src="assets/logo.png" alt="شعار عمرو شاهين">
-<div class="fbrand">عمرو شاهين</div>
-<p>سوق المواد الغذائية — المنطقة الشمالية • تبوك، السعودية</p>
-<p><a href="market-study.html">دراسة السوق</a> •</p>
-<p class="cvlink"><a href="cv.html">نبذة مهنية</a></p>
-</footer>
+    <section class="insight" id="market-reading">
+      <div class="wrap insight-grid">
+        <div class="insight-copy">
+          <div class="section-head">
+            <div class="kicker">قراءة السوق بوضوح</div>
+            <h2>ما الذي يتحرك؟<br>ولماذا يختاره العميل؟</h2>
+            <p class="section-intro">نحوّل بيانات البيع وملاحظات السوق إلى صورة مفهومة: ما الأصناف ذات الحركة، أين توجد فجوات التوافر، وكيف تختلف الفرصة بين قناة وأخرى أو مدينة وأخرى.</p>
+          </div>
+          <div class="analysis-cards">
+            <article class="analysis-card">
+              <div class="analysis-card-top"><span class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 19V5m0 14h16M8 15v-4m4 4V7m4 8v-6m4 6V9"/></svg></span><h3>حركة الصنف</h3></div>
+              <p>تحليل أداء الأصناف بحسب القناة والفترة، لتمييز ما يستحق التوسع وما يحتاج مراجعة.</p>
+              <div class="chips"><span class="chip">وحدات وقيمة البيع</span><span class="chip">الهامش</span><span class="chip">الصلاحية والهالك</span><span class="chip">الموسمية</span></div>
+            </article>
+            <article class="analysis-card">
+              <div class="analysis-card-top"><span class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4 4M8 11h6M11 8v6"/></svg></span><h3>صورة المنافس</h3></div>
+              <p>مقارنة ميدانية تساعد على كشف الفروقات في العرض والتسعير والتوافر.</p>
+              <div class="chips"><span class="chip">السعر والحجم</span><span class="chip">العروض</span><span class="chip">الرف والتوافر</span><span class="chip">القناة والمدينة</span></div>
+            </article>
+          </div>
+          <p class="truth-note">تُبنى التوصيات على بيانات النشاط المتاحة والملاحظة الميدانية. وعندما تكون البيانات محدودة، نوضح ذلك ونحدد ما يلزم جمعه قبل الجزم بحركة صنف أو فرصة سوق.</p>
+        </div>
+        <div class="insight-photo-wrap">
+          <img class="insight-photo" src="assets/hero.webp" alt="ممر منتجات في متجر تجزئة يعكس واقع المنافسة والتشكيلة على الرف" loading="lazy">
+          <div class="photo-stamp">الرف يحكي جزءًا من القصة — والبيانات تكملها</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="digital-market" id="ecommerce">
+      <div class="wrap digital-grid">
+        <div class="digital-copy">
+          <div class="section-head">
+            <div class="kicker">القناة الرقمية في السعودية</div>
+            <h2>حجم يتزايد — والفرصة تُقرأ حسب فئتك.</h2>
+            <p class="section-intro">التجارة الإلكترونية أصبحت جزءًا مهمًا من صورة السوق. أستخدم المؤشرات الوطنية كخلفية، ثم أربطها ببيانات الصنف والقناة والمنطقة قبل تقديم أي توصية.</p>
+          </div>
+        </div>
+        <div class="digital-stats">
+          <article class="digital-stat">
+            <div>
+              <div class="digital-stat-label">معاملات التجارة الإلكترونية عبر مدى · الربع الأول 2026</div>
+              <div class="digital-number">98.4 <small>مليار ريال</small></div>
+              <p class="digital-stat-desc">ارتفعت 41.9% مقارنة بالربع الأول 2025، ضمن بيانات قنوات الدفع الإلكترونية التي يعرضها البنك المركزي السعودي.</p>
+            </div>
+            <a class="digital-source" href="https://www.sama.gov.sa/_layouts/download.aspx?SourceUrl=/en-US/Publications/EconomicReports/DevelopmentReports/Key_Economic_Developments_Q1_2026-EN.pdf" target="_blank" rel="noopener noreferrer">المصدر: البنك المركزي السعودي · تقرير الربع الأول 2026 ↗</a>
+          </article>
+          <article class="digital-stat secondary">
+            <div>
+              <div class="digital-stat-label">مؤشر مبيعات التجارة الإلكترونية · الربع الثالث 2026</div>
+              <div class="digital-number">+4.8<small>%</small></div>
+              <p class="digital-stat-desc">نمو سنوي للمؤشر الوطني؛ ارتفع مكوّن التجزئة 6.6% وتجارة الجملة 2.7% عن الربع المقابل من 2025.</p>
+            </div>
+            <a class="digital-source" href="https://www.stats.gov.sa/en/w/news/240" target="_blank" rel="noopener noreferrer">المصدر: الهيئة العامة للإحصاء · إحصاءات الربع الثالث 2026 ↗</a>
+          </article>
+          <p class="digital-caveat">للتوضيح: رقم مدى يغطي معاملات مدى فقط، وليس كل وسائل الدفع. والمؤشرات وطنية عامة وليست مبيعات أغذية أو أرقامًا خاصة بالمنطقة الشمالية؛ تقييم فئة أو مدينة بعينها يحتاج بياناتها وملاحظة السوق.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="services" id="what-i-do">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="kicker">خدمات مصممة لواقع نشاطك</div>
+          <h2>من سؤال السوق إلى خطة قابلة للتنفيذ.</h2>
+          <p class="section-intro">أعمل مع المتاجر والمطاعم والموزعين والعلامات الغذائية، وأرتب التوصيات بحسب القناة والمدينة وهدف النشاط.</p>
+        </div>
+        <div class="services-grid">
+          <article class="service-card featured">
+            <div class="service-num">01 / MARKET</div>
+            <h3>تحليل السوق والمنافسين</h3>
+            <p>فهم قنوات البيع وحضور المنافسين وأسعارهم وعروضهم، مع تحديد فرص النمو والفجوات في المنطقة الشمالية.</p>
+            <a class="service-link" href="#method">كيف نحلل؟ <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </article>
+          <article class="service-card">
+            <div class="service-num">02 / ASSORTMENT</div>
+            <h3>التشكيلة وحركة الأصناف</h3>
+            <p>مراجعة الأداء حسب الصنف والعبوة والقناة، ثم اقتراح تشكيلة متوازنة تجمع بين الحركة والهامش والصلاحية.</p>
+            <a class="service-link" href="#method">ما المخرجات؟ <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </article>
+          <article class="service-card">
+            <div class="service-num">03 / SALES</div>
+            <h3>تطوير المبيعات والحسابات</h3>
+            <p>تحسين التوافر والعرض على الرف، تطوير الحسابات، وترتيب متابعة واضحة لأداء الأصناف والعملاء.</p>
+            <a class="service-link" href="#contact">ناقش احتياجك <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </article>
+          <article class="service-card">
+            <div class="service-num">04 / SUPPLY</div>
+            <h3>الموردون والتوريد</h3>
+            <p>مقارنة خيارات التوريد والشروط والخدمة، ودعم بناء علاقة أكثر استقرارًا بين النشاط والمورد.</p>
+            <a class="service-link" href="#contact">ناقش احتياجك <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </article>
+          <article class="service-card">
+            <div class="service-num">05 / EXECUTION</div>
+            <h3>التوافر والصلاحيات والهالك</h3>
+            <p>مراجعة تدوير المخزون وممارسات العرض والتبريد، والحد من النواقص والمرتجعات والهدر.</p>
+            <a class="service-link" href="#method">منهجية العمل <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </article>
+          <article class="service-card">
+            <div class="service-num">06 / NORTH REGION</div>
+            <h3>دخول وتوسع في المنطقة الشمالية</h3>
+            <p>ترتيب المدن والقنوات والشركاء المحتملين للموردين والعلامات الراغبة في التوسع شمالًا.</p>
+            <a class="service-link" href="#experience">تعرف على الخبرة <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="process" id="method">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="kicker">منهجية عملية</div>
+          <h2>خطوات واضحة، من التشخيص إلى المتابعة.</h2>
+          <p class="section-intro">القرار الجيد يبدأ بسؤال مضبوط، ويتحسن بالمراجعة مع حركة السوق. كل خطوة ترتبط باحتياج النشاط والبيانات المتوفرة.</p>
+        </div>
+        <div class="process-grid">
+          <article class="process-card"><div class="process-step">STEP 01</div><h3>نفهم الهدف</h3><p>نحدد نوع النشاط والقناة والمدينة والتحدي أو فرصة النمو التي تريد العمل عليها.</p></article>
+          <article class="process-card"><div class="process-step">STEP 02</div><h3>نجمع الشواهد</h3><p>نراجع بيانات البيع والمخزون، ونكملها بملاحظة التوافر والأسعار والعروض في السوق.</p></article>
+          <article class="process-card"><div class="process-step">STEP 03</div><h3>نحلل ونرتّب</h3><p>نقارن الأداء حسب الصنف والقناة والفترة، ثم نحدد الأولويات والتشكيلة المناسبة.</p></article>
+          <article class="process-card"><div class="process-step">STEP 04</div><h3>ننفّذ ونقيس</h3><p>نحوّل الأولويات إلى خطوات ومؤشرات متابعة، ونراجعها مع تغير الموسم وحركة السوق.</p></article>
+        </div>
+        <div class="output-panel">
+          <div><strong>مخرجات عملية، لا تقرير يُترك على الرف</strong><p>تُحدد تفاصيلها بحسب نطاق العمل والبيانات المتاحة.</p></div>
+          <div class="output-list"><span class="output-item">ملخص السوق والقناة</span><span class="output-item">مقارنة المنافسين</span><span class="output-item">أولويات التشكيلة</span><span class="output-item">خطة تنفيذ ومتابعة</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience">
+      <div class="wrap profile-grid">
+        <div class="profile-intro">
+          <div class="kicker">خبرة من أرض البيع</div>
+          <h2>أعرف تفاصيل السوق من الزيارة اليومية حتى إدارة المنطقة.</h2>
+          <p class="section-intro">بدأت في التوزيع والبيع الميداني، ثم انتقلت إلى قيادة مبيعات المنطقة. هذه الخبرة تربط قراءة الأرقام بما يحدث فعلًا عند العميل وعلى الرف.</p>
+          <div class="location-tag"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg> تبوك · حائل · سكاكا · عرعر</div>
+        </div>
+        <div class="timeline">
+          <article class="timeline-item">
+            <div class="timeline-date">2024 — حتى الآن</div>
+            <h3>مشرف مبيعات المنطقة</h3>
+            <div class="timeline-company">Lactalis Saudi Arabia · قطاع الأجبان والألبان</div>
+            <p>إدارة عمليات المبيعات في المنطقة، متابعة الحسابات الرئيسية والفريق، وضمان توافر المنتجات وأداء الأصناف في السوق.</p>
+          </article>
+          <article class="timeline-item">
+            <div class="timeline-date">2014 — 2023</div>
+            <h3>مندوب توزيع ومبيعات</h3>
+            <div class="timeline-company">Lactalis Saudi Arabia · تبوك</div>
+            <p>زيارات العملاء واستلام الطلبات، متابعة التوافر والعرض، بناء العلاقات وتوسيع التشكيلة لدى نقاط البيع.</p>
+          </article>
+          <article class="timeline-item">
+            <div class="timeline-date">2006</div>
+            <h3>بكالوريوس تجارة</h3>
+            <div class="timeline-company">جامعة بنها</div>
+            <p>العربية لغة أم · الإنجليزية بمستوى متوسط للعمل.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <div class="wrap audience">
+      <div class="audience-panel">
+        <div class="audience-title">أعمل مع:</div>
+        <div class="audience-list"><span class="audience-pill">السوبرماركت والبقالات</span><span class="audience-pill">المطاعم والكافيهات</span><span class="audience-pill">الموزعون والتجار</span><span class="audience-pill">الموردون والعلامات الغذائية</span></div>
+      </div>
+    </div>
+
+    <section class="contact" id="contact">
+      <div class="wrap">
+        <div class="contact-panel">
+          <div class="contact-copy">
+            <div class="kicker">الخطوة التالية</div>
+            <h2>خلّينا نحدد أين توجد فرصتك القادمة.</h2>
+            <p>شارك نبذة عن نشاطك والسوق الذي تعمل فيه، ونبدأ بتحديد السؤال الأهم والخطوة العملية المناسبة.</p>
+          </div>
+          <div class="contact-actions">
+            <a class="button button-light" href="https://www.linkedin.com/in/amr-shahien-060464458/" target="_blank" rel="noopener noreferrer">تواصل عبر LinkedIn <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></a>
+            <a class="button button-line" href="mailto:amrshahien22@gmail.com">أرسل بريدًا</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap">
+    <span>© عمرو شاهين · استشارات مبيعات الأغذية · تبوك، المملكة العربية السعودية</span>
+    <div class="footer-links"><a href="https://www.linkedin.com/in/amr-shahien-060464458/" target="_blank" rel="noopener noreferrer">LinkedIn</a><a href="https://amrshahien.com/assets/amr-shahien-cv.pdf" target="_blank" rel="noopener noreferrer">السيرة الذاتية</a><a href="https://amrshahien.com/" target="_blank" rel="noopener noreferrer">الموقع الحالي</a></div>
+  </footer>
 </body>
 </html>
